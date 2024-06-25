@@ -20,6 +20,8 @@ It is a production ready Spring Boot REST API built from the ground up. The simp
 
 * Lombok
 
+## Steps to Run the API Locally
+
 **1. Clone the application**
 
 ```bash
