@@ -1,4 +1,4 @@
-# About Expense Tracker API
+## About Expense Tracker API
 
 It is a production ready Spring Boot REST API built from the ground up. The simple goal of this API is to track the user's daily spending. If you are interested in building this API, you can take a look at the course [here.](https://www.udemy.com/course/build-production-ready-rest-api-with-spring-boot-expense-manager-api/)
 
