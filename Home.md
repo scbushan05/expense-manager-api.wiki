@@ -4,7 +4,7 @@ It is a production ready Spring Boot REST API built from the ground up. The simp
 
 ![Screenshot 2024-06-25 at 11 33 58 AM](https://github.com/scbushan05/expense-manager-api/assets/19311256/b274e980-55d0-4872-9efa-db9b3938a2d6)
 
-### Tech Stack
+## Tech Stack
 
 * Java 17
 
